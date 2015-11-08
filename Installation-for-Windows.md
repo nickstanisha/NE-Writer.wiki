@@ -1,3 +1,7 @@
+## Update
+MITIE now has [pre-compiled Python 2.7 binaries](https://github.com/mit-nlp/MITIE#precompiled-python-27-binaries) which will make the installation process easier for Python users on Windows.  The instructions below are for building a shared library from source
+
+=====
 The best way to install [MITIE](https://github.com/mit-nlp/MITIE) is with [CMake](https://cmake.org/), and I've found that the easiest way to get CMake on Windows is by installing it with [Cygwin](https://www.cygwin.com/) by selecting "cmake" under "Devel" during setup.
 
 While you are doing this, also make sure that PyQt4 is being included by checkin under "Python" during setup.

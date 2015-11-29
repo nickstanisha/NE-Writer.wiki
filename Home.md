@@ -1,1 +1,1 @@
-Welcome to the MITIE-Writer wiki!
+Welcome to the NE-Writer wiki!
